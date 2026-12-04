@@ -1,4 +1,4 @@
-﻿# VMRobot â€” Free Proxmox VE Automation Panel for WHMCS & WISECP
+﻿# VMRobot - Free Proxmox VE Automation Panel for WHMCS & WISECP
 
 [![Website](https://img.shields.io/badge/Website-vmrobot.io-0ea5e9?style=flat-square)](https://vmrobot.io)
 [![Documentation](https://img.shields.io/badge/Docs-vmrobot.io%2Fdocs-10b981?style=flat-square)](https://vmrobot.io/en/docs)
@@ -12,7 +12,7 @@
 
 | Repository | Platform | Version | Documentation |
 | --- | --- | --- | --- |
-| [`vmrobotio/WHMCS** (`v8+` / PHP `8.1+`) | `1.1.1` | [WHMCS Setup Guide](https://vmrobot.io/en/docs/whmcs-modul-kurulumu) |
+| [`vmrobotio/whmcs-proxmox`](https://github.com/vmrobotio/whmcs-proxmox) | **WHMCS** (`v8+` / PHP `8.1+`) | `1.1.1` | [WHMCS Setup Guide](https://vmrobot.io/en/docs/whmcs-modul-kurulumu) |
 | [`vmrobotio/wisecp-proxmox`](https://github.com/vmrobotio/wisecp-proxmox) | **WISECP** (`v5` / PHP `8.1+`) | `1.1.2` | [WISECP Setup Guide](https://vmrobot.io/en/docs/wisecp-modul-kurulumu) |
 
 ---
